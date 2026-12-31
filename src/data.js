@@ -65,9 +65,9 @@ export const apps = [
 
   {
     id: 9,
-    name: "로아랩",
+    name: "로아업",
     description: "캐릭터 스펙업 효율",
-    url: "https://lo4.app/",
+    url: "https://loaup.com/",
     image: "/images/specup.png"
   },
 
