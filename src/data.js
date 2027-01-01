@@ -33,9 +33,9 @@ export const apps = [
 
   {
     id: 5,
-    name: "로아랩",
+    name: "로아업",
     description: "지옥 보상 효율",
-    url: "https://lo4.app/tools/hell-reward",
+    url: "https://loaup.com/hell-reward",
     image: "/images/hell.png"
   },
 
