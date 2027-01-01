@@ -85,13 +85,5 @@ export const apps = [
     description: "생활 제작 효율 계산",
     url: "https://loatool.taeu.kr/calculator/craft",
     image: "/images/farming.png"
-  },
-
-  {
-    id: 11,
-    name: "껨산기",
-    description: "특재 효율 및 재련 비용",
-    url: "https://www.gcalc.kr/refining-simulation",
-    image: "/images/special_refining.png"
   }
 ];
